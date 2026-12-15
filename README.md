@@ -44,6 +44,7 @@ Miss any of those and it is tip-dump material. We will not merge it.
 | [No implicit state machines](entries/no-implicit-state-machines.md) | Steve Ruiz |
 | [YAGNI](entries/yagni.md) | Nate Berkopec |
 | [Perceived perf](entries/perceived-perf.md) | swyx (@swyx) |
+| [Black-box](entries/black-box.md) | Nate Berkopec |
 
 ## Classics, literature via Matt
 
